@@ -143,5 +143,5 @@ This release fixes vulnerabilities by updating dependencies:
 
 * Updated dependency `exasol-bucketfs:2.2.0` to `2.4.1`
 * Updated dependency `exasol-toolbox:10.0.0` to `14.0.1`
-* Updated dependency `pyexasol:2.2.2` to `2.4.1`
+* Updated dependency `pyexasol:2.2.2` to `4.1.0`
 * Updated dependency `types-pyyaml:6.0.12.20260518` to `6.0.12.20261217`
